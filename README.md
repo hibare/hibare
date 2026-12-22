@@ -2,9 +2,9 @@
 
 # Shubham Hibare
 
-**Senior Security Software Engineer**
+**Just an Engineer :wink:**
 
-📍 Bengaluru, India • ✉️ [github@hibare.in](mailto:github@hibare.in)
+📍 Hyderabad, India • ✉️ [github@hibare.in](mailto:github@hibare.in)
 
 [LinkedIn](https://linkedin.com/in/hibare) • [Twitter](https://twitter.com/crazy_shubs) • [Website](https://hibare.in)
 
